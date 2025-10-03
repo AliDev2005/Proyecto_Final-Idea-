@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contáctanos | Ready To Play</title>
+  <link rel="stylesheet" href="../CSS/style-contacto.css">
+  <link rel="icon" href="../IMG/LogoRDTPY.png" type="logo/png">
+</head>
+<body>
+  <!-- NAV -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">🎮 Ready To Play</div>
+      <ul class="nav-links">
+        <li><a href="../HTML/RDTPY.html">Inicio</a></li>
+        <li><a href="compatibilidad.html">Compatibilidad</a></li>
+        <li><a href="especificaciones.html">Especificaciones</a></li>
+        <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- FORMULARIO -->
+  <main>
+    <section class="form-section">
+      <h1>Contáctanos</h1>
+      <p>Déjanos tus datos y nos pondremos en contacto contigo lo antes posible.</p>
+
+      <form action="#" method="post" class="contact-form">
+        <!-- Nombre -->
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" required minlength="3">
+
+        <!-- Apellido -->
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" name="apellido" placeholder="Ingrese su apellido" required minlength="3">
+
+        <!-- Correo -->
+        <label for="correo">Correo Electrónico:</label>
+        <input type="email" id="correo" name="correo" placeholder="ejemplo@email.com" required>
+
+        <!-- Fecha -->
+        <label for="fechanacimiento">Fecha de Nacimiento:</label>
+        <input type="date" id="fechanacimiento" name="fechanacimiento" required>
+
+        <!-- Teléfono -->
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono" placeholder="+57 300 000 0000" required>
+
+        <!-- Dirección -->
+        <label for="direccion">Dirección:</label>
+        <input type="text" id="direccion" name="direccion" required>
+
+        <!-- Comentarios -->
+        <label for="comentarios">Comentarios:</label>
+        <textarea name="comentarios" id="comentarios" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+
+        <!-- Botones -->
+        <div class="form-buttons">
+          <input type="submit" value="Enviar">
+          <input type="reset" value="Limpiar">
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Ready To Play. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
